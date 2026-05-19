@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions & Tracking | Sapthagiri NPS University</title>
+  <link rel="icon" href="collegelogo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <img src="collegelogo.png" alt="SNPSU Logo">
+      <span class="nav-logo-text">SNPSU</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#programs">Programs</a></li>
+      <li><a href="index.html#campus">Campus</a></li>
+      <li><a href="index.html#events">Events</a></li>
+      <li><a href="index.html#placements">Placements</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="admissions.html" style="color: var(--gold);">Admissions</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#programs">Programs</a></li>
+      <li><a href="index.html#campus">Campus</a></li>
+      <li><a href="index.html#events">Events</a></li>
+      <li><a href="index.html#placements">Placements</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="admissions.html" style="color: var(--gold);">Admissions</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <header class="admissions-hero">
+    <div class="hero-content" style="margin-top: 60px;">
+      <div class="hero-badge reveal">Admissions Portal</div>
+      <h1 class="text-reveal" style="margin-top: 16px;">Application & Fees</h1>
+      <p class="hero-subtitle reveal" style="margin-top: 16px;">Manage your journey to excellence</p>
+    </div>
+  </header>
+
+  <!-- Application Tracking -->
+  <section class="section section-dark" id="tracking">
+    <div class="section-header reveal">
+      <span class="section-label">For Students</span>
+      <h2 class="section-title text-reveal">Application Tracking</h2>
+      <div class="section-line"></div>
+      <p class="section-desc">Enter your unique Application ID below to check the current status of your admission process.</p>
+    </div>
+    
+    <div class="reveal">
+      <div class="tracker-box">
+        <input type="text" id="appId" placeholder="Enter Application ID (e.g., SNPSU-2026-001)">
+        <button onclick="checkStatus()">Track Status</button>
+      </div>
+
+      <div class="status-result" id="statusResult">
+        <h4>Application Found</h4>
+        <p><strong>Applicant Name:</strong> John Doe</p>
+        <p><strong>Program:</strong> Computer Applications (MCA)</p>
+        <p><strong>Date Applied:</strong> May 10, 2026</p>
+        <div style="margin-top: 16px;">
+          <span class="status-badge pending" id="statusBadge">Review Pending</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fees Structure -->
+  <section class="section section-cream" id="fees">
+    <div class="section-header reveal">
+      <span class="section-label">Academic Year 2026-27</span>
+      <h2 class="section-title text-reveal">Fees Structure</h2>
+      <div class="section-line"></div>
+    </div>
+    
+    <div class="fees-table-container reveal-scale">
+      <table class="fees-table">
+        <thead>
+          <tr>
+            <th>Program</th>
+            <th>Duration</th>
+            <th>Tuition Fee (Per Year)</th>
+            <th>Eligibility</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Medicine (MBBS)</strong></td>
+            <td>5.5 Years</td>
+            <td>₹ 15,00,000</td>
+            <td>NEET Qualified</td>
+          </tr>
+          <tr>
+            <td><strong>Engineering (B.Tech - AI & ML)</strong></td>
+            <td>4 Years</td>
+            <td>₹ 3,50,000</td>
+            <td>10+2 with PCM (60%)</td>
+          </tr>
+          <tr>
+            <td><strong>Management (MBA)</strong></td>
+            <td>2 Years</td>
+            <td>₹ 4,00,000</td>
+            <td>Graduation + Entrance</td>
+          </tr>
+          <tr>
+            <td><strong>Computer Applications (MCA)</strong></td>
+            <td>2 Years</td>
+            <td>₹ 2,00,000</td>
+            <td>BCA/B.Sc with Math</td>
+          </tr>
+          <tr>
+            <td><strong>Applied Sciences (B.Sc Data Science)</strong></td>
+            <td>3 Years</td>
+            <td>₹ 1,50,000</td>
+            <td>10+2 Science</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Admin Application Management -->
+  <section class="section section-dark" id="admin">
+    <div class="section-header reveal">
+      <span class="section-label">Authorized Personnel Only</span>
+      <h2 class="section-title text-reveal">Admin Dashboard</h2>
+      <div class="section-line"></div>
+      <p class="section-desc">Manage applicant statuses, review documents, and send admissions decisions.</p>
+    </div>
+
+    <div class="admin-dashboard reveal">
+      <div style="padding: 24px; border-bottom: 1px solid rgba(197,160,68,0.1); display: flex; justify-content: space-between; align-items: center;">
+        <h3 style="font-family: 'Playfair Display', serif; color: var(--gold);">Recent Applications</h3>
+        <button class="action-btn" style="background: var(--gold); color: var(--dark);">Export Data</button>
+      </div>
+      <div style="overflow-x: auto;">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>App ID</th>
+              <th>Name</th>
+              <th>Program</th>
+              <th>Submission Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SNPSU-001</td>
+              <td>Jane Smith</td>
+              <td>B.Tech AI & ML</td>
+              <td>May 18, 2026</td>
+              <td>
+                <select>
+                  <option value="pending">Review Pending</option>
+                  <option value="approved" selected>Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+              <td><button class="action-btn">View Profile</button></td>
+            </tr>
+            <tr>
+              <td>SNPSU-002</td>
+              <td>John Doe</td>
+              <td>MCA</td>
+              <td>May 10, 2026</td>
+              <td>
+                <select>
+                  <option value="pending" selected>Review Pending</option>
+                  <option value="approved">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+              <td><button class="action-btn">View Profile</button></td>
+            </tr>
+            <tr>
+              <td>SNPSU-003</td>
+              <td>Rahul Sharma</td>
+              <td>MBA</td>
+              <td>May 19, 2026</td>
+              <td>
+                <select>
+                  <option value="pending">Review Pending</option>
+                  <option value="approved">Approved</option>
+                  <option value="rejected" selected>Rejected</option>
+                </select>
+              </td>
+              <td><button class="action-btn">View Profile</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="collegelogo.png" alt="SNPSU Logo">
+        <p>Sapthagiri NPS University — at the forefront of multidisciplinary education, shaping leaders for tomorrow.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html#about">About Us</a><a href="index.html#programs">Programs</a><a href="index.html#campus">Campus</a><a href="index.html#events">Events</a><a href="index.html#placements">Placements</a>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <a href="#">Medicine</a><a href="#">Engineering</a><a href="#">Management</a><a href="#">Computer Applications</a><a href="#">Applied Sciences</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="#">admissions@snpsu.ac.in</a><a href="#">+91 80 XXXX XXXX</a><a href="#">Bangalore, Karnataka, India</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sapthagiri NPS University. All Rights Reserved.</p>
+      <p>Designed with ♥</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function checkStatus() {
+      const input = document.getElementById('appId').value;
+      const result = document.getElementById('statusResult');
+      const badge = document.getElementById('statusBadge');
+      
+      if(input.trim() !== '') {
+        result.classList.add('active');
+        
+        // Mock random status logic based on input length
+        if(input.length % 2 === 0) {
+          badge.className = 'status-badge approved';
+          badge.textContent = 'Application Approved';
+        } else {
+          badge.className = 'status-badge pending';
+          badge.textContent = 'Review Pending';
+        }
+      } else {
+        alert("Please enter a valid Application ID.");
+        result.classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>
